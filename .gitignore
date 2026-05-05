@@ -1,0 +1,4 @@
+# I want to ignore all the node_modules because anyone can install
+node_modules
+# I w
+.env
